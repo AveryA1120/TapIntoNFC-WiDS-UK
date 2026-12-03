@@ -2,28 +2,52 @@
 
 Welcome to the Women in Data Science NFC Workshop!
 
-In this workshop, you'll build your own **digital business card** using HTML, CSS, and JavaScript. Once your website is published, you can program your NFC card to open your digital business card with a simple tap.
+In this workshop, you'll build your own **digital business card** using HTML, CSS, and JavaScript. You'll start with the Women in Data Science starter project, customize it in GitHub Codespaces, publish it with GitHub Pages, and program your NFC card to open your website with a tap.
 
-The goal is to create a professional, personalized networking tool that you can use at career fairs, conferences, hackathons, interviews, and other professional events.
+The goal is to create a professional, personalized networking tool you can use at career fairs, conferences, hackathons, interviews, and other professional events.
 
-## Project Overview
+---
 
-Your digital business card will include:
+# Start Here: Make Your Own Copy
 
-- Your name and professional title
-- Your major, degree, or area of study
-- A short professional introduction
-- Links to your professional profiles
-- Your portfolio and resume
-- Your professional email address
+First, create your own copy of the workshop starter project. This keeps your changes separate from the original Women in Data Science repository.
 
-## Project Structure
+[![Fork this repository](https://img.shields.io/badge/Fork%20this%20repository-Create%20your%20own%20copy-2ea44f?style=for-the-badge&logo=github)](https://github.com/davislayla350/TapIntoNFC-WiDS-UK/fork)
 
-Create the following files:
+1. Sign in to [GitHub](https://github.com/).
+2. Click the **Fork this repository** button above.
+3. Keep the repository name as `TapIntoNFC-WiDS-UK` or choose a different name.
+4. Make sure the fork is created under your own GitHub account.
+5. Click **Create fork**.
+
+You should now have your own copy at:
+
+`https://github.com/YOUR-USERNAME/TapIntoNFC-WiDS-UK`
+
+**Important:** Complete the rest of the workshop in your own fork, not in the original Women in Data Science repository.
+
+---
+
+# Part 1: Open Your Project in GitHub Codespaces
+
+GitHub Codespaces gives you a VS Code-style development environment right in your browser. You do not need to install a code editor on your computer.
+
+### Step 1: Create Your Codespace
+
+1. Open your newly forked repository.
+2. Click the green **Code** button.
+3. Select the **Codespaces** tab.
+4. Click **Create codespace on main**.
+5. Wait for the editor to finish loading.
+
+Your project files should appear in the Explorer panel on the left.
+
+### Step 2: Find Your Project Files
+
+Your repository contains:
 
 ```text
-nfc-business-card/
-│
+TapIntoNFC-WiDS-UK/
 ├── index.html
 ├── style.css
 ├── script.js
@@ -37,32 +61,49 @@ nfc-business-card/
 | `script.js` | Interactive functionality |
 | `README.md` | Project documentation |
 
+### Step 3: Preview Your Website
+
+You can run a small local web server inside Codespaces to preview your business card.
+
+1. In Codespaces, open **Terminal → New Terminal**.
+2. Run this command:
+
+```bash
+python -m http.server 8000
+```
+
+3. Open the **Ports** tab in the bottom panel.
+4. Find port **8000**.
+5. Click **Open in Browser** (or the globe icon) to view your website.
+
+Keep the terminal running while you preview the site. After editing and saving your files, refresh the browser to see your changes.
+
+If port 8000 does not appear automatically, use **Forward a Port** in the Ports tab and enter `8000`.
+
 ---
 
-# Part 1: Customize Your Digital Business Card
+# Part 2: Customize Your Digital Business Card
 
-## 1. HTML: index.html
+## 1. HTML: `index.html`
 
 HTML controls the content and structure of your website.
 
-Open `index.html` and customize the following:
+Open `index.html` and customize:
 
-- **Your Name:** Replace the placeholder with your full name.
+- **Your Name:** Replace the placeholder with your name.
 - **Major / Professional Title:** Add your major, degree, or career title.
 - **Bio:** Write 2–3 sentences introducing yourself.
 - **LinkedIn:** Add your LinkedIn profile URL.
 - **GitHub:** Add your GitHub profile URL.
 - **Portfolio:** Add your personal website.
-- **Email:** Add your professional email address.
+- **Email:** Add a professional email address.
 - **Resume:** Add a publicly accessible resume link.
 
-You can remove any links you don't need or add additional professional links.
+You can remove links you don't need or add additional professional links.
 
-## 2. CSS: style.css
+## 2. CSS: `style.css`
 
 CSS controls how your digital business card looks.
-
-You can customize:
 
 | Element | CSS property |
 |---|---|
@@ -75,11 +116,9 @@ You can customize:
 | Card spacing | `padding` |
 | Card width | `max-width` |
 
-**Experiment with your design!**
+Experiment with color palettes, fonts, button styles, and backgrounds while keeping your design professional and easy to navigate.
 
-Try different color palettes, fonts, button styles, and backgrounds while keeping your design professional and easy to navigate.
-
-## 3. JavaScript: script.js
+## 3. JavaScript: `script.js`
 
 JavaScript adds functionality to your website.
 
@@ -90,64 +129,58 @@ The starter code includes:
 
 You can experiment with additional functionality, but the starter version is enough for your NFC business card.
 
+**Remember to save your changes** with `Ctrl + S`.
+
 ---
 
-# Part 2: Publish Your Website with GitHub Pages
+# Part 3: Publish Your Website with GitHub Pages
 
-Your website must be publicly accessible before you can connect it to your NFC card.
+Codespaces lets you edit and preview your project. GitHub Pages publishes it online so anyone can visit it.
 
-We will use GitHub Pages, a free static website hosting service.
+### Step 1: Save Your Changes to GitHub
 
-### Step 1: Create a GitHub repository
+1. In Codespaces, open the **Source Control** panel on the left.
+2. Review the files you changed.
+3. Enter a commit message, such as `Customize my digital business card`.
+4. Click **Commit**.
+5. If prompted, confirm that you want to stage and commit your changes.
+6. Click **Sync Changes** or **Push** to send your changes to your GitHub repository.
 
-1. Sign in to [GitHub](https://github.com/).
-2. Select **New Repository**.
-3. Name your repository `nfc-business-card`.
-4. Set the repository to Public.
-5. Create the repository.
+You can also use the Source Control panel to review changes before committing.
 
-### Step 2: Upload your files
+### Step 2: Enable GitHub Pages
 
-Upload the following files:
-- `index.html`
-- `style.css`
-- `script.js`
-
-Make sure all three files are in the root of your repository.
-
-### Step 3: Enable GitHub Pages
-
-1. Open your repository.
+1. Open your fork on GitHub.
 2. Select **Settings**.
 3. Navigate to **Pages**.
-4. Under Build and deployment, select **Deploy from a branch**.
+4. Under **Build and deployment**, select **Deploy from a branch**.
 5. Select the `main` branch.
-6. Select the `/ (root)` folder.
+6. Select the `/(root)` folder.
 7. Click **Save**.
 
-### Step 4: Access your website
+### Step 3: Access Your Website
 
-GitHub will generate a public URL for your website.
+GitHub will publish your website at an address similar to:
 
-Your URL should look similar to:
+```text
+https://YOUR-USERNAME.github.io/TapIntoNFC-WiDS-UK/
+```
 
-`https://YOUR-USERNAME.github.io/nfc-business-card/`
+If you changed your repository name, replace `TapIntoNFC-WiDS-UK` in the URL with your repository's name.
 
-It may take a few minutes for your website to become available.
-
-Open the URL and make sure everything works before moving on.
+It may take a few minutes for the first deployment to finish. Return to **Settings → Pages** to find the published URL, then open it and make sure everything works.
 
 Official documentation: [GitHub Pages](https://pages.github.com/)
 
 ---
 
-# Part 3: Program Your NFC Card
+# Part 4: Program Your NFC Card
 
 Now that your website is live, you can connect it to your NFC card!
 
 ### What You'll Need
 
-- Your programmed NFC card
+- Your NFC card
 - A smartphone with NFC capabilities
 - The published URL of your website
 - The NFC Tools mobile application
@@ -170,7 +203,7 @@ Your NFC card should now open your digital business card when tapped against a c
 
 ---
 
-# Part 4: Test Your NFC Card
+# Part 5: Test Your NFC Card
 
 Before considering your project complete, test everything.
 
@@ -188,6 +221,7 @@ Before considering your project complete, test everything.
 | Resource | Link |
 |---|---|
 | GitHub | https://github.com/ |
+| GitHub Codespaces | https://github.com/features/codespaces |
 | GitHub Pages | https://pages.github.com/ |
 | HTML Documentation | https://developer.mozilla.org/en-US/docs/Web/HTML |
 | CSS Documentation | https://developer.mozilla.org/en-US/docs/Web/CSS |
@@ -196,17 +230,19 @@ Before considering your project complete, test everything.
 
 ## Important Reminders
 
+- Work in your own fork, not the original workshop repository.
 - Your GitHub repository must be public for this workshop's GitHub Pages setup.
 - Your website URL, not your source code, is what gets stored on the NFC card.
 - Never include passwords, sensitive personal information, or private account details on your public website.
 - Your NFC card can generally be rewritten if you want to change the website it opens later.
 - If you update your website files but keep the same URL, your NFC card does not need to be reprogrammed.
+- Codespaces usage is subject to GitHub account quotas and usage limits. Stop or delete your Codespace when you are finished to avoid using additional compute time.
 
 ---
 
 ## Final Thoughts
 
-Your digital business card is more than just a coding exercise. It's a professional networking tool that you can continue building as you grow academically and professionally.
+Your digital business card is more than just a coding exercise. It's a professional networking tool you can continue building as you grow academically and professionally.
 
 Customize it, make it yours, and start connecting!
 
