@@ -1,0 +1,116 @@
+/* GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f6;
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 25px;
+}
+
+/* BUSINESS CARD */
+
+.profile-card {
+    background: white;
+
+    width: 100%;
+    max-width: 420px;
+
+    padding: 40px 30px;
+
+    border-radius: 16px;
+
+    text-align: center;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* PERSONAL INFORMATION */
+
+.profile-header h1 {
+    font-size: 30px;
+    color: #252525;
+
+    margin-bottom: 10px;
+}
+
+.profile-header h2 {
+    font-size: 16px;
+    font-weight: 500;
+
+    color: #666;
+
+    margin-bottom: 20px;
+}
+
+.bio {
+    font-size: 14px;
+    line-height: 1.7;
+
+    color: #777;
+
+    margin-bottom: 30px;
+}
+
+/* PROFESSIONAL LINKS */
+
+.links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.links a {
+    display: block;
+
+    background: #303846;
+    color: white;
+
+    padding: 14px;
+
+    border-radius: 8px;
+
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+
+    transition: background 0.2s ease;
+}
+
+.links a:hover {
+    background: #536176;
+}
+
+/* FOOTER */
+
+footer {
+    margin-top: 30px;
+
+    font-size: 12px;
+    color: #999;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 480px) {
+
+    .profile-card {
+        padding: 30px 22px;
+    }
+
+    .profile-header h1 {
+        font-size: 26px;
+    }
+
+}
